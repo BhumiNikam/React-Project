@@ -1,4 +1,23 @@
-import React, { useState } from 'react'
+import React from 'react'
+import Student from './Student'
+
+const App = () => {
+  return (
+    <div>
+      <Student/>
+      
+    </div>
+  )
+}
+
+export default App;
+
+
+
+
+
+
+/*import React, { useState } from 'react'
 import './App.css'
 
 
@@ -99,6 +118,5 @@ const App = () => {
       </center>
     </div>
   )
-}
+}*/
 
-export default App
